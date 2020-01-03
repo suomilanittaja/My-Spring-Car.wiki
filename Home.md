@@ -1,1 +1,1 @@
-Welcome to the My-Spring-Car wiki!
+Welcome to the My Spring Car wiki!
